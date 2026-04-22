@@ -1,0 +1,8 @@
+{
+  "env": {
+    "node": true,
+    "es2021": true,
+    "jest": true    // reconnaît describe, test, expect
+  },
+  "extends": "eslint:recommended"
+}

@@ -1,0 +1,14 @@
+# Dépendances — jamais dans Git
+node_modules/
+
+# Fichiers générés
+coverage/
+dist/
+
+# Variables d'environnement — jamais dans Git !
+.env
+.env.local
+
+# Système
+.DS_Store
+Thumbs.db
